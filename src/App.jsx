@@ -5,11 +5,11 @@ import Footer from './components/Footer';
 
 
 function App() {
-  const mySkills = ['HTML', 'CSS', 'JavaScript', 'PHP', 'React', 'Node.js', 'Python', 'SQL', 'Git', 'GitHub', 'Numpy', 'Pandas', 'Matplotlib', 'Seaborn', 'Scikit-learn', 'MongoDB'];
-  
+  const mySkills = ['HTML', 'CSS', 'JavaScript', 'PHP', 'React', 'Node.js', 'Git', 'GitHub', 'MongoDB', 'aws', 'terraform', 'docker', 'kubernetes'];
+
   return (
     <div>
-      <Header name="Yug Umrania" />
+      <Header name="Param Vadhadiya" />
       <About />
       <Skills skillList={mySkills} />
       <Footer />
